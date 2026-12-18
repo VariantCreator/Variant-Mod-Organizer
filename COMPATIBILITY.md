@@ -1,28 +1,30 @@
 # Compatibility patches
 
-Auto patch works with any mod authorâ€™s prepared compatibility files. It applies a matching patch; it cannot combine arbitrary Blueprint code.
+## Apply a patch
 
-Dova Locks 1.1.6 with Pickup and Move 1.0 is recognized automatically. Select both mods, analyze, and click **Auto patch**. The original mod files stay untouched.
+Add your mods and any separate patch package to **Merge workspace**, then choose **Analyze**. If the files match a patch, click **Auto patch**. Dova Locks 1.1.6 and Pickup and Move 1.0 are recognized in either order. The original files stay in place.
 
-**Merge anyway** is a separate manual override. It exports the later mod's versions for unresolved conflicts after a warning. It does not make those versions compatible or mark the conflicts as patched.
+Use **Conflict choices** for any remaining overlaps. Choose the data value or complete asset version you want, then click **Apply choices**. Choosing one compiled version can leave out features from the other. Combining two Blueprint behaviors requires an author patch.
 
-## For mod authors
+If a patch is unavailable, check the exact mod versions. Two patches that replace the same file differently or break each other's dependencies can't run together. Keep the patch that fits your loadout and analyze the list again.
 
-Ship your compiled replacement assets in a PAK with an EXMOD descriptor, or in an EXMODZ. Add a `VariantAssetPatches` object to that descriptor. Normal EXMOD data changes still belong in `Rows`.
+## Package a patch for your mod
 
-- `Schema`: `1`.
-- `Patches`: an array of patch definitions.
-- Each definition has `Name`, `Files`, and optional `Requires`.
-- Each `Files` entry has `Path`, `Sha256`, and `Replaces`.
-- `Path` is relative to `Icarus/Content`, with forward slashes.
-- `Sha256` is the lowercase SHA-256 of the replacement file included in your package.
-- `Replaces` is an array of SHA-256 values for the original file revisions your patch supports.
-- Each `Requires` entry has `Path` and `Sha256` for a dependency that must be present in the finished merge. Dependencies may come from another selected mod.
+Include the compiled replacements in a PAK with an EXMOD descriptor, or in an EXMODZ. Add a `VariantAssetPatches` object to the descriptor. Keep normal EXMOD data changes in `Rows`.
 
-Keep related `.uasset` and `.uexp` files together. Include other changed companions too. If a companion stays unchanged, list its expected hash in `Requires`.
+| Field | What to include |
+| --- | --- |
+| `Schema` | The number `1`. |
+| `Patches` | An array of up to 32 patch definitions. |
+| `Name` | A name of 1 to 120 characters for each patch. |
+| `Files` | An array of 1 to 128 replacements per patch. Each entry contains `Path`, `Sha256` and `Replaces`. |
+| `Path` | The asset path relative to `Icarus/Content`, using forward slashes. |
+| `Sha256` | The lowercase SHA-256 hash of the replacement file in your package. |
+| `Replaces` | An array of 1 to 16 SHA-256 hashes identifying the original file revisions this replacement supports. |
+| `Requires` | An optional array of up to 128 dependencies per patch. Each entry gives the `Path` and `Sha256` of a file that must be present in the finished merge. Another selected mod can supply it. |
 
-The Organizer checks every conflicting revision against the patchâ€™s supported hashes, verifies the replacement bytes and dependencies, and leaves unrelated conflicts alone. Changed inputs require another analysis. Conflicting data values still require the userâ€™s choice.
+Keep each `.uasset` or `.umap` with its companion files, including `.uexp`, `.ubulk` and `.uptnl` where present. Include changed companions in `Files` and list unchanged ones in `Requires`. Sound banks (`.bank`) and localization files (`.locres`, `.locmeta`) are separate whole files.
 
-If two matching patches propose different replacements for the same file, Auto patch will not choose between them. Select the correct patch for your mod list. After updating a patch, update its file hashes as well.
+Use each path only once per list. Update the hashes whenever the file contents change. Include the supported mod versions and credits with your download.
 
-This metadata describes your compiled compatibility files. Include player instructions and credits, and keep your project source out of the download.
+The organizer checks the replacement files, the original revisions involved in each conflict and the required dependencies. It keeps matching patch declarations in the merged EXMOD descriptor so the patch remains available when you merge that PAK again.

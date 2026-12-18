@@ -1,28 +1,119 @@
-# Variant Mod Organizer 1.7 beta
+# Variant Mod Organizer 1.0
 
-By Dova. Beta, provided as-is.
+By Dova
 
-Manage local ICARUS PAK mods, import IMM merges, build a merged PAK, and edit Dova Locks saves.
+Build an ICARUS mod pack, resolve conflicts and switch between server profiles. Open Variant Interactive Maps while you play.
 
-Extract the whole portable ZIP and run Variant-Mod-Organizer.exe, or use the installer. Windows 10 (1809+) or Windows 11, 64-bit. The runtime is included.
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-Close ICARUS and IMM before changing mods. Choose your game or server folder, then open Manage mods. Dova Locks is not bundled or downloaded automatically. Organizer updates are checked only when you choose them.
+## 🧭 Get started
 
-## Merge mods
+Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is included.
 
-Choose Merge mods, add local EXMOD, EXMODZ, mod ZIPs or supported PAK files, arrange the order, and click Analyze. If a matching compatibility patch is available, click **Auto patch**, then build. Review any remaining conflicts first. Import the finished PAK and select only the originals included in it to move them to Disabled. Use the same merged PAK on the server and clients.
+- **Installer**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
-This beta supports standard IMM row changes and version 11 PAKs using no compression, zlib or gzip. Oodle, encrypted and older PAKs need an EXMODZ alternative. Merges are limited to 512 MB of unpacked content. Auto patch supports author-provided compatibility patches for any mod. Dova Locks 1.1.6 + Pickup and Move 1.0 is recognized out of the box, in either order. It uses the files you selected and checks their versions by file hash; it does not download mods or invent missing Blueprint fixes. Unresolved conflicts block the normal Build button. **Merge anyway** is a separate option: after a warning, the later mod's files win. This can break features or protection; it does not combine Blueprint behavior. Arrays are treated as complete values. Different values require your choice of the later mod. Raw full-table mods are compared with the current game data; prefer EXMODZ after game updates.
+If you already have a preview build, download this release manually once. Close the organizer before installing. Your mods, profiles and settings stay in place.
 
-## Edit saves
+Choose the ICARUS folder containing `Content` and `Binaries` with **Change folder**. Close the game, server and IMM before changing installed mods. If the Mods folder is missing, use **Create Mods folder** on the dashboard. Installing your first PAK also creates it.
 
-Keep the world's A and B saves together, then open either one. Search for an owner, player or lock. Select Edit this lock to change ownership, PIN or player access. Undo this lock or Discard all edits restores pending changes.
+## 🛠️ Create a data mod
 
-Review and save writes both slots and backs up both originals. Stop the game or server first. Upload both edited files to a hosted server before restarting it. JSON imports are staged for review; they do not save immediately. JSON exports contain PINs and Steam IDs, so keep them private.
+1. Choose your game folder and open **Create a mod**. Search for a table, then select a row.
+2. In **Fields**, choose a value and click **Set value**. You can also edit the row in **JSON**. Use **Copy as new** for a separate row with a unique name.
+3. Review **Original** and **Changes**. Click **Stage row** for each edit. You can include rows from several tables.
+4. Name the mod. **Save EXMOD** keeps an editable JSON project. **Open EXMOD** reopens projects saved by this editor.
+5. **Build PAK** creates a standalone mod. **Send to Merge** adds your project to a merge. Keep the EXMOD so you can edit the mod after a game update.
 
-IMM-merged Dova Locks uses the same save editor. Merging PAKs does not combine worlds or save files.
+The editor checks row names and value types. It reads the game’s tables without changing them. Check new references and gameplay in a separate world before sharing a mod.
 
-[Downloads and support](https://github.com/VariantCreator/Variant-Mod-Organizer)
-[Variant website](https://variantinteractivemap.org)
+## 🔀 Build a merged PAK
 
-[Compatibility patch format for mod authors](https://github.com/VariantCreator/Variant-Mod-Organizer/blob/main/COMPATIBILITY.md)
+1. Open **Merge workspace** and choose **Downloads & installed**. For local mods, use **Add files** or drag them in. You can also start from **Merge selected files** in Downloads.
+2. Arrange at least two mods with **Move up** and **Move down**. The merge includes every row, top to bottom. **Remove from list** keeps the file on disk.
+3. Choose **Analyze** or press **Ctrl+Enter** for **Quick build**, which pauses for warnings or conflicts.
+4. Resolve conflicts and check **Merge details**. In **PAK details**, name your PAK and choose zlib or no compression. Anyone with the PAK can read its optional author, version and description.
+5. Choose **Build merged PAK** and save outside `Content`. In **Import built merge**, check only the included originals to move them to Disabled. Use the same PAK on the server and each PC.
+
+### Choose what to keep
+
+Independent edits combine automatically. In **Conflict choices**, **Ctrl+F** searches and **F8** jumps to the next unresolved choice.
+
+- **Review suggestions** includes hidden rows. Check each reason. Suggestions compare values with installed game data and can combine changes to different named entries or to separate fields within the same entry.
+- For compiled assets, suggestions consider missing parts and references. Keep one complete version or use **Auto patch** with a matching author patch. Combining Blueprint behaviors may require a custom patch. Suggestions can't guarantee compatibility.
+- To favor one mod, filter the list and choose **Prefer mod** for pending conflicts in view. Decide uncertain cases individually. **Undo batch** reverses the last group. **Apply choices** checks the result again.
+
+**Save list** creates a private `.vmo-list`. Keep the originals. **Open list** and **Analyze** restore choices when paths, order, files and game data still match.
+
+### Merge preferences
+
+The gear in **Merge workspace** lets you choose a starting folder for exports and the compression for new projects. You can hide suggestions, show only open conflicts or jump to the next unresolved conflict after applying choices. Clear **Unresolved** to see decisions you’ve already applied.
+
+### Supported files
+
+Add up to 100 inputs. Merges support 4 GiB unpacked in total and 512 MiB per item.
+
+- Use IMM EXMOD or EXMODZ files, or version 11 PAKs stored uncompressed or compressed with zlib or gzip.
+- A ZIP can contain one PAK, one EXMODZ or a single loose mod. If it includes alternatives, extract the version you want first.
+- Related asset files stay together. Sound banks (`.bank`) and localization files (`.locres`, `.locmeta`) stay intact.
+
+## 📦 Follow a server pack
+
+Open **Server packs**. Choose the Variant repository or enter your server’s public GitHub repository as `owner/repository`. Use **Check now** for a one-time check. To get alerts, select **PAK updates**, **Server profiles** or both and choose **Save alerts**.
+
+Alerts start off. When you subscribe, the organizer checks at startup and every six hours while open. **Dismiss update** hides that revision. **Stop following** turns off automatic checks.
+
+1. Choose **Check local files** to compare installed PAKs and Downloads with the release. Leave every PAK checked for a full install, or select individual files.
+2. **Download selected** verifies the files against GitHub’s SHA-256 checksums. It skips matching copies. If an older copy is disabled, enable it in **Manage installed** and check again before replacing it.
+3. Close ICARUS and IMM. Choose **Install selected** and review the filenames. If a PAK contains a merge, tick only the original mods it replaces. Leave other mods unchecked. Updates keep existing load-order numbers and back up replaced files.
+4. If the server published a profile, choose **Review profile**. Install any missing or changed files, check again and save the profile. Review and apply it in **Mod profiles**. A profile changes which mods are enabled. If the review flags a priority difference, use **Load order** to match the server.
+
+### Prepare a weekly update
+
+Anyone can prepare files. Publishing requires write access to the GitHub repository. Only share mods you have permission to redistribute. All attached files will be public.
+
+1. Open **Server packs** and enter your repository. Choose **Prepare files**. You can also choose **Prepare release** after building a standalone mod or a merge.
+2. Use **Add PAKs** or drop files into the list. **Downloads and installed** lets you search downloaded, enabled and disabled PAKs. Extract any archives first.
+3. Include one standalone PAK, several standalone PAKs or a mix of merged and standalone files. A merge and a separate anti-cheat PAK can go in the same release. The organizer copies each file separately. Removing a selection leaves the original file alone.
+4. Use a fresh tag such as `pack-week-263`. Tags starting with `merged-` also work. Keep the filenames consistent between releases. The optional `Server.vmo-loadout` lists every selected PAK and its checksum.
+5. Choose **Prepare files** and pick a folder outside the game. Review the copies in **Open folder**. Names use letters A–Z, numbers, dots, dashes and underscores. The organizer strips its own load-order suffixes from the copies and records the original priorities in the profile.
+6. Choose **New GitHub release**. Confirm the repository and tag. Drag the prepared files from the organizer into the attachment area on GitHub. Mark it as a **pre-release** and leave **Set as latest** unchecked. Review the attachments before you publish. The organizer never signs in or publishes for you.
+
+Include the full current set in each release so new players can get everything at once. A release can contain up to 100 PAKs, each under 2 GiB, with a total of up to 4 GiB.
+
+For a profile without bundled mods, use **Export list** in **Load order** and attach just the `.vmo-loadout` to a pack release. Players supply their own matching files. Profiles contain filenames, priorities, sizes and checksums. They exclude local paths and game saves.
+
+## 🗺️ Interactive maps
+
+Open **Interactive maps** to use the live Variant site in the organizer. Choose the ICARUS prospect on the map, jump to notes or tools, or open the Valheim world explorer. Adjust the scale or choose **Keep on top** to keep the map nearby.
+
+The viewer needs an internet connection and Microsoft Edge WebView2 Runtime. Markers and notes in the launcher are separate from your regular browser. Use **Open in browser** for Google sign-in, shared maps and downloads.
+
+## 🔢 Set load order
+
+Lower rows take priority in **Load order**. **Check overlaps** finds enabled PAKs sharing file paths. **Merge overlaps** opens them in the order shown.
+
+**Apply order** renames enabled and disabled PAKs with numbered priorities. Review the filenames first and update merge lists that use old paths. To undo, check **Restore original names** and apply again.
+
+**Export list** saves enabled filenames and checksums. Use **Compare list** on another PC to spot differences.
+
+## 👥 Build a profile
+
+In **Mod profiles**, use **Build profile** or **Edit mods** to pick from Downloads, Enabled and Disabled. **Review profile** shows every copy path. **Save profile** copies PAKs from direct downloads or single-PAK ZIPs to Disabled. Originals stay in Downloads. Build EXMOD and EXMODZ files in Merge workspace first.
+
+**Save current** records enabled filenames for this installation. **Update profile** replaces a saved selection after review. Check the moves before choosing **Apply profile** to change what's enabled.
+
+## 🔎 Find and manage mods
+
+Search Nexus Mods or Jimk72 / IMM by name or author in **Browse mods**. Nexus also accepts mod IDs, links and `@author`. Connect a Nexus API key for file lists and downloads. Premium supports direct downloads. Free accounts can paste a **Mod Manager Download** link into **Nexus download link**.
+
+Use **Install PAK or ZIP** in Downloads or drag installed mods between Enabled and Disabled in **Manage installed**. **Delete permanently** in Downloads and **Delete selected** in Manage installed both erase files after confirmation. Neither can be undone.
+
+## ⚙️ Settings and local tools
+
+- Choose from six themes and eight accent colors. Adjust text size, spacing, dashboard rows, sorting and the starting catalog.
+- English is the default. **Settings** also offers Spanish, French, German, Brazilian Portuguese, Simplified Chinese and Japanese. Some messages may still appear in English.
+- **PAK utilities** verifies, compares and extracts PAKs. In **Diagnostics**, open **Anti-cheat actions** to search a local journal or a copy from your server's `Saved\Logs` folder. Player names, Steam IDs and event details stay hidden until you select **Show player details**.
+- Merging, profiles and diagnostics run locally. Catalogs, previews, maps, downloads and update checks use the internet. Extract portable updates into a fresh folder.
+
+[Support](https://github.com/VariantCreator/Variant-Mod-Organizer/issues) · [Variant website](https://variantinteractivemap.org) · [Compatibility patch format for mod authors](https://github.com/VariantCreator/Variant-Mod-Organizer/blob/main/COMPATIBILITY.md)
