@@ -1,21 +1,24 @@
-# Variant Mod Organizer 1.0
+# Variant Mod Organizer 1.0.1
 
 By Dova
 
 Build an ICARUS mod pack, resolve conflicts and switch between server profiles. Open Variant Interactive Maps while you play.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.1) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
 ## 🧭 Get started
 
 Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is included.
 
-- **Installer**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Updating from 1.0?** Open **Organizer updates** and choose **Download and open setup**. After setup, open the organizer and check that it shows **1.0.1**.
+- **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.1-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 If you already have a preview build, download this release manually once. Close the organizer before installing. Your mods, profiles and settings stay in place.
 
 Choose the ICARUS folder containing `Content` and `Binaries` with **Change folder**. Close the game, server and IMM before changing installed mods. If the Mods folder is missing, use **Create Mods folder** on the dashboard. Installing your first PAK also creates it.
+
+While the organizer is open, the dashboard and **Manage installed** refresh when you add, remove, replace or rename a PAK. A short notice tells you what changed. Press **F5** on the dashboard to scan again.
 
 ## 🛠️ Create a data mod
 
@@ -33,7 +36,7 @@ The editor checks row names and value types. It reads the game’s tables withou
 2. Arrange at least two mods with **Move up** and **Move down**. The merge includes every row, top to bottom. **Remove from list** keeps the file on disk.
 3. Choose **Analyze** or press **Ctrl+Enter** for **Quick build**, which pauses for warnings or conflicts.
 4. Resolve conflicts and check **Merge details**. In **PAK details**, name your PAK and choose zlib or no compression. Anyone with the PAK can read its optional author, version and description.
-5. Choose **Build merged PAK** and save outside `Content`. In **Import built merge**, check only the included originals to move them to Disabled. Use the same PAK on the server and each PC.
+5. Choose **Build merged PAK** and review the sources, warnings and decisions. **Quick build** also stops for this review. Choose a save location outside `Content`. To install the result, choose **Import built merge** and check only the originals it replaces. Use the same PAK on the server and each PC.
 
 ### Choose what to keep
 
@@ -63,10 +66,11 @@ Open **Server packs**. Choose the Variant repository or enter your server’s pu
 
 Alerts start off. When you subscribe, the organizer checks at startup and every six hours while open. **Dismiss update** hides that revision. **Stop following** turns off automatic checks.
 
-1. Choose **Check local files** to compare installed PAKs and Downloads with the release. Leave every PAK checked for a full install, or select individual files.
-2. **Download selected** verifies the files against GitHub’s SHA-256 checksums. It skips matching copies. If an older copy is disabled, enable it in **Manage installed** and check again before replacing it.
+1. Choose **Check local files**. The summary checks the whole pack, even if you uncheck a file. The selection count only tells you which files you chose.
+2. For **Not downloaded**, choose **Download selected**. This saves a verified copy in Downloads. If you see **Downloaded — not installed**, go straight to the next step. For a disabled mod, open **Manage installed** and enable it first.
 3. Close ICARUS and IMM. Choose **Install selected** and review the filenames. If a PAK contains a merge, tick only the original mods it replaces. Leave other mods unchecked. Updates keep existing load-order numbers and back up replaced files.
-4. If the server published a profile, choose **Review profile**. Install any missing or changed files, check again and save the profile. Review and apply it in **Mod profiles**. A profile changes which mods are enabled. If the review flags a priority difference, use **Load order** to match the server.
+4. Wait for **Installation complete**. The organizer checks every installed PAK against the release. If files are still missing, the summary names the remaining mods.
+5. Review your profile and load order before joining. If the server published a profile, choose **Review profile** and save it. Use **Mod profiles** to check and apply it. Open **Load order** to match the server’s priorities.
 
 ### Prepare a weekly update
 
@@ -91,9 +95,9 @@ The viewer needs an internet connection and Microsoft Edge WebView2 Runtime. Mar
 
 ## 🔢 Set load order
 
-Lower rows take priority in **Load order**. **Check overlaps** finds enabled PAKs sharing file paths. **Merge overlaps** opens them in the order shown.
+Lower rows take priority in **Load order**. **Check overlaps** finds enabled PAKs sharing file paths. Mods can still conflict in play even when no paths match. **Merge overlaps** opens them in the order shown.
 
-**Apply order** renames enabled and disabled PAKs with numbered priorities. Review the filenames first and update merge lists that use old paths. To undo, check **Restore original names** and apply again.
+The first preview proposes numbered filenames even if you leave the order alone. **Review renames** shows both filenames and the folder for every change. Choose **Cancel** to go back or **Apply order** to rename the files. Disabled mods stay disabled. Update any merge lists that use old paths. To undo, check **Restore original names** and review the changes again.
 
 **Export list** saves enabled filenames and checksums. Use **Compare list** on another PC to spot differences.
 
