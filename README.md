@@ -1,20 +1,27 @@
-# Variant Mod Organizer 1.0.1
+# Variant Mod Organizer 1.0.2
 
 By Dova
 
-Build an ICARUS mod pack, resolve conflicts and switch between server profiles. Open Variant Interactive Maps while you play.
+I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.1) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.2) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+
+## What’s new in 1.0.2
+
+- Save PAKs with each profile and review replacements before switching.
+- Write a README and share it with your PAK in one ZIP. Read a mod’s embedded details without unpacking it.
+- Check for damaged files, game version differences and possible conflicts with enabled mods.
+- See when you last checked a server pack and which files still need attention.
 
 ## 🧭 Get started
 
 Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is included.
 
-- **Updating from 1.0?** Open **Organizer updates** and choose **Download and open setup**. After setup, open the organizer and check that it shows **1.0.1**.
+- **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.1-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.2-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
-If you already have a preview build, download this release manually once. Close the organizer before installing. Your mods, profiles and settings stay in place.
+Close the organizer before installing. Your mods, profiles and settings stay in place.
 
 Choose the ICARUS folder containing `Content` and `Binaries` with **Change folder**. Close the game, server and IMM before changing installed mods. If the Mods folder is missing, use **Create Mods folder** on the dashboard. Installing your first PAK also creates it.
 
@@ -37,6 +44,12 @@ The editor checks row names and value types. It reads the game’s tables withou
 3. Choose **Analyze** or press **Ctrl+Enter** for **Quick build**, which pauses for warnings or conflicts.
 4. Resolve conflicts and check **Merge details**. In **PAK details**, name your PAK and choose zlib or no compression. Anyone with the PAK can read its optional author, version and description.
 5. Choose **Build merged PAK** and review the sources, warnings and decisions. **Quick build** also stops for this review. Choose a save location outside `Content`. To install the result, choose **Import built merge** and check only the originals it replaces. Use the same PAK on the server and each PC.
+
+### Share a PAK
+
+Use **PAK details** to add installation notes in the README field. Choose **Create a distribution ZIP** to bundle the PAK with `README.txt`, including the author, version and your notes. Leave it off to save your notes beside the PAK as a separate `.README.txt` file. The ZIP choice is independent of PAK compression.
+
+Choose **View embedded details** after building, or **View PAK details** in PAK utilities, to read the author, version and description inside the PAK.
 
 ### Choose what to keep
 
@@ -66,7 +79,7 @@ Open **Server packs**. Choose the Variant repository or enter your server’s pu
 
 Alerts start off. When you subscribe, the organizer checks at startup and every six hours while open. **Dismiss update** hides that revision. **Stop following** turns off automatic checks.
 
-1. Choose **Check local files**. The summary checks the whole pack, even if you uncheck a file. The selection count only tells you which files you chose.
+1. **Not checked yet** means the organizer hasn't compared your files with this pack. Choose **Check local files** and look for the time of the last check. The summary covers the whole pack, even if you uncheck a file.
 2. For **Not downloaded**, choose **Download selected**. This saves a verified copy in Downloads. If you see **Downloaded — not installed**, go straight to the next step. For a disabled mod, open **Manage installed** and enable it first.
 3. Close ICARUS and IMM. Choose **Install selected** and review the filenames. If a PAK contains a merge, tick only the original mods it replaces. Leave other mods unchecked. Updates keep existing load-order numbers and back up replaced files.
 4. Wait for **Installation complete**. The organizer checks every installed PAK against the release. If files are still missing, the summary names the remaining mods.
@@ -103,9 +116,19 @@ The first preview proposes numbered filenames even if you leave the order alone.
 
 ## 👥 Build a profile
 
-In **Mod profiles**, use **Build profile** or **Edit mods** to pick from Downloads, Enabled and Disabled. **Review profile** shows every copy path. **Save profile** copies PAKs from direct downloads or single-PAK ZIPs to Disabled. Originals stay in Downloads. Build EXMOD and EXMODZ files in Merge workspace first.
+In **Mod profiles**, choose **Build profile** or **Edit mods** to pick from Downloads, Enabled and Disabled. Review your selection and save it. A downloaded PAK or a PAK from a single-PAK ZIP goes into Disabled until you apply the profile. Originals stay in Downloads.
 
-**Save current** records enabled filenames for this installation. **Update profile** replaces a saved selection after review. Check the moves before choosing **Apply profile** to change what's enabled.
+- Choose **Build PAK** for EXMOD or EXMODZ files. Add the finished PAK to your profile.
+- Choose **Extract PAKs** to pick individual mods from a supported ZIP. For other archives, extract them in a separate folder and use **Add extracted PAK**.
+- Choose **Select installed** if a matching name already appears in Enabled or Disabled.
+
+**Save current** saves copies of your enabled PAKs. Each saved profile has its own folder. Saving changes records the selected installed versions and keeps earlier copies, which takes extra disk space. Older profiles that only list filenames still work. Save them again to keep copies.
+
+Check the preview before choosing **Apply profile**. If a saved PAK differs from an installed file with the same name, the preview shows the replacement. Applying the change backs up the installed file first.
+
+## Check a PAK
+
+**Verify** checks the PAK contents and compares available game version information with your installation. It also looks for files and table rows that may overlap with enabled mods. An older mod may still work. Unknown means there wasn't enough information to compare. A clean check can't rule out every conflict or confirm how the mod plays.
 
 ## 🔎 Find and manage mods
 

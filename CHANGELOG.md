@@ -1,4 +1,11 @@
-# Variant Mod Organizer 1.0.1
+# Variant Mod Organizer 1.0.2
+
+- See when your server pack was last checked and what still needs to be installed.
+- Preview changes before switching profiles. Save copies of selected mods with your profile.
+- Add a README and make a distribution ZIP when you build a merged PAK.
+- Inspect the details inside a PAK and check for damage, version differences and potential conflicts.
+
+## 1.0.1
 
 - Server packs show which mods still need to be downloaded, installed or enabled. After installation you can open your profiles and load order directly.
 - The dashboard and installed mod list refresh when files change in your Mods folder.
