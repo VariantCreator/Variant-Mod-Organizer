@@ -1,12 +1,21 @@
-# Variant Mod Organizer 1.0.3
+# Variant Mod Organizer 1.0.4
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.3) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.4) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## What’s new in 1.0.3
+## Windows startup fix in 1.0.4
+
+If 1.0.3 closes before the window opens, you can update without opening it. This fixes a missing icon that stopped Windows from starting the organizer.
+
+- **Installed version** — [Download the 1.0.4 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.4/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
+- **Portable version** — [Download the 1.0.4 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.4/Variant-Mod-Organizer-1.0.4-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
+
+Keep your mods, downloads, settings and profiles. You don’t need to uninstall or delete anything.
+
+## Profile and update features
 
 - Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
 - Get a pop-up when a new organizer version is ready. You decide when to update.
@@ -27,7 +36,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.3-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.4-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 

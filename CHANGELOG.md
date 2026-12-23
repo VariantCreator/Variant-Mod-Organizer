@@ -1,4 +1,8 @@
-# Variant Mod Organizer 1.0.3
+# Variant Mod Organizer 1.0.4
+
+- Fixed a Windows startup crash in 1.0.3. The organizer now uses the icon built into the application, so a missing shortcut icon can’t stop it from opening.
+
+## 1.0.3
 
 - Check downloads alongside installed mods in a profile. Review can extract archives and build PAKs for you.
 - Choose when to update from a pop-up in the launcher.
