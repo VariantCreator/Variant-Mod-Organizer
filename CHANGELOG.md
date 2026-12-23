@@ -1,4 +1,12 @@
-# Variant Mod Organizer 1.0.2
+# Variant Mod Organizer 1.0.3
+
+- Check downloads alongside installed mods in a profile. Review can extract archives and build PAKs for you.
+- Choose when to update from a pop-up in the launcher.
+- Get a separate reminder for changes to server packs and profiles you follow.
+- Read formatted release notes without the extra asterisks.
+- Start menu and desktop shortcuts use the blue Variant icon.
+
+## 1.0.2
 
 - See when your server pack was last checked and what still needs to be installed.
 - Preview changes before switching profiles. Save copies of selected mods with your profile.

@@ -1,17 +1,25 @@
-# Variant Mod Organizer 1.0.2
+# Variant Mod Organizer 1.0.3
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.2) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.3) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## What’s new in 1.0.2
+## What’s new in 1.0.3
 
-- Save PAKs with each profile and review replacements before switching.
-- Write a README and share it with your PAK in one ZIP. Read a mod’s embedded details without unpacking it.
-- Check for damaged files, game version differences and possible conflicts with enabled mods.
-- See when you last checked a server pack and which files still need attention.
+- Check downloads in **Build profile**, or choose **Add to profile** in Downloads. Review builds or extracts supported mods for you.
+- Get a pop-up when a new organizer version is ready. You decide when to update.
+- Follow a server pack to get a separate pop-up when its PAKs or profile change.
+- Read release notes with headings, bold text and lists in the launcher.
+
+Setup now uses the blue Variant icon for the Start menu and optional desktop shortcut. If you pinned an old portable copy, unpin it and pin the installed organizer from Start.
+
+### Update reminders
+
+The organizer checks GitHub at startup and every six hours while open. Turn off **Check for organizer updates automatically** in **Settings** if you prefer to check manually. Server pack alerts stay off until you opt in under **Server packs**.
+
+**Remind me later** hides that notice until you reopen the organizer. **Skip this version** silences one organizer version. **Dismiss update** hides the current pack changes. You can still review either update manually.
 
 ## 🧭 Get started
 
@@ -19,7 +27,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.2-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.3-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 
@@ -116,11 +124,13 @@ The first preview proposes numbered filenames even if you leave the order alone.
 
 ## 👥 Build a profile
 
-In **Mod profiles**, choose **Build profile** or **Edit mods** to pick from Downloads, Enabled and Disabled. Review your selection and save it. A downloaded PAK or a PAK from a single-PAK ZIP goes into Disabled until you apply the profile. Originals stay in Downloads.
+Check the box beside each mod in **Build profile**. You can also select files in **Downloads**, click **Add to profile** and choose a new or existing profile.
 
-- Choose **Build PAK** for EXMOD or EXMODZ files. Add the finished PAK to your profile.
-- Choose **Extract PAKs** to pick individual mods from a supported ZIP. For other archives, extract them in a separate folder and use **Add extracted PAK**.
-- Choose **Select installed** if a matching name already appears in Enabled or Disabled.
+- Check a PAK or an installed copy to include it. Matching downloads use the installed file.
+- Check a ZIP, 7z or RAR archive. If it contains several versions, choose the files you want when you review the profile.
+- Check an EXMOD or EXMODZ to build a PAK from your game data during review. Use **Merge workspace** if you need to resolve conflicts or customize the build.
+
+**Review profile** prepares copies without changing your enabled mods. Going back discards temporary files. **Save profile** puts new PAKs in Disabled until you apply the profile. Your downloads stay in place.
 
 **Save current** saves copies of your enabled PAKs. Each saved profile has its own folder. Saving changes records the selected installed versions and keeps earlier copies, which takes extra disk space. Older profiles that only list filenames still work. Save them again to keep copies.
 
