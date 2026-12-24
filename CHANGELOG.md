@@ -1,4 +1,10 @@
-# Variant Mod Organizer 1.0.4
+# Variant Mod Organizer 1.0.5
+
+- **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
+- If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
+- **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
+
+## 1.0.4
 
 - Fixed a Windows startup crash in 1.0.3. The organizer now uses the icon built into the application, so a missing shortcut icon can’t stop it from opening.
 

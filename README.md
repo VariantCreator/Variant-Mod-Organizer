@@ -1,17 +1,25 @@
-# Variant Mod Organizer 1.0.4
+# Variant Mod Organizer 1.0.5
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.4) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.5) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## Windows startup fix in 1.0.4
+## What’s new in 1.0.5
 
-If 1.0.3 closes before the window opens, you can update without opening it. This fixes a missing icon that stopped Windows from starting the organizer.
+- **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
+- If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
+- **Verify** compares the data revision in newer PAKs with your installation. Older mods may still work if the revisions differ.
 
-- **Installed version** — [Download the 1.0.4 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.4/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
-- **Portable version** — [Download the 1.0.4 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.4/Variant-Mod-Organizer-1.0.4-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
+After a game update, let Steam finish, then reopen your project or analyze your merge again from the original mods. Existing PAKs stay as they are until you rebuild them. If you only have a merged PAK, you can try rebuilding it on its own in **Merge workspace** if it includes a complete EXMOD. Keep a backup and enable only one copy.
+
+### If 1.0.3 closes at startup
+
+You can install the current version without opening the organizer.
+
+- **Installed version** — [Download the 1.0.5 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.5/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
+- **Portable version** — [Download the 1.0.5 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.5/Variant-Mod-Organizer-1.0.5-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
 
 Keep your mods, downloads, settings and profiles. You don’t need to uninstall or delete anything.
 
@@ -36,7 +44,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.4-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.5-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 
@@ -57,7 +65,7 @@ The editor checks row names and value types. It reads the game’s tables withou
 ## 🔀 Build a merged PAK
 
 1. Open **Merge workspace** and choose **Downloads & installed**. For local mods, use **Add files** or drag them in. You can also start from **Merge selected files** in Downloads.
-2. Arrange at least two mods with **Move up** and **Move down**. The merge includes every row, top to bottom. **Remove from list** keeps the file on disk.
+2. For multiple mods, set the order with **Move up** and **Move down**. The merge includes every row, top to bottom. **Remove from list** keeps the file on disk.
 3. Choose **Analyze** or press **Ctrl+Enter** for **Quick build**, which pauses for warnings or conflicts.
 4. Resolve conflicts and check **Merge details**. In **PAK details**, name your PAK and choose zlib or no compression. Anyone with the PAK can read its optional author, version and description.
 5. Choose **Build merged PAK** and review the sources, warnings and decisions. **Quick build** also stops for this review. Choose a save location outside `Content`. To install the result, choose **Import built merge** and check only the originals it replaces. Use the same PAK on the server and each PC.
