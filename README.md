@@ -1,18 +1,16 @@
-# Variant Mod Organizer 1.0.6
+# Variant Mod Organizer 1.0.7
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.6) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.7) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## What’s new in 1.0.6
+## What’s new in 1.0.7
 
-On 1.0.5? Open **Organizer updates** and choose **Download and open setup**. If you use the portable edition, extract the new ZIP into a fresh folder.
-
-- Merge audio settings and other INI changes alongside game data and assets. Choose **Auto patch** when a matching patch is available for a shared menu.
-- Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
-- Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+- **Merge workspace** automatically applies a matching settings menu patch during analysis.
+- **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
+- To repair a previous merge, add the PAK to **Merge workspace** and analyze it. Review the result, save it under a new name and disable the old copy before playing.
 
 ### Game data
 
@@ -26,8 +24,8 @@ After an ICARUS update, reopen the project or analyze your mods again. Use the o
 
 You can install the current version without opening the organizer.
 
-- **Installed version** — [Download the 1.0.6 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.6/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
-- **Portable version** — [Download the 1.0.6 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.6/Variant-Mod-Organizer-1.0.6-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
+- **Installed version** — [Download the 1.0.7 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.7/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
+- **Portable version** — [Download the 1.0.7 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.7/Variant-Mod-Organizer-1.0.7-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
 
 Keep your mods, downloads, settings and profiles. You don’t need to uninstall or delete anything.
 
@@ -52,7 +50,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.6-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.7-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 
@@ -84,11 +82,11 @@ Use **Add files** for a merged PAK, then add the new mods and analyze them toget
 
 The organizer uses embedded EXMOD edits when available. For other tables it compares the file with your game. Missing fields and rows keep their current defaults. If an edit depends on removing those defaults or the EXMOD disagrees with the table, check the original mods before using the result.
 
-### Voice, controls and menus
+### Audio, controls and menus
 
-Add the original Icarus Voice PAK or its download ZIP. Its audio configuration stays inside the PAK at `Icarus/Config/Windows/WindowsEngine.ini`. Leave the old standalone audio patch disabled. The organizer keeps unrelated INI keys together and asks about competing values. Check shared keys carefully. Keeping two actions on one button can trigger both.
+A PAK can include both game assets and audio settings. The organizer keeps unrelated INI keys together and asks about competing values. Check shared keys carefully. Keeping two actions on one button can trigger both.
 
-For matching Voice and GamePad Support builds, choose **Auto patch** to keep both menus. If the patch isn’t offered, choosing one compiled menu or gameplay asset can remove features from the other mod. Look for a matching author patch. File checks can’t confirm in-game behavior.
+Check the list of applied patches before you build. If no matching patch is available, choosing one compiled menu or gameplay asset can remove features from the other mod. Look for a matching author patch. File checks can’t confirm in-game behavior.
 
 ### UE4SS and mod packs
 

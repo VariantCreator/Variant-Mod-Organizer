@@ -1,6 +1,10 @@
-# Variant Mod Organizer 1.0.6
+# Variant Mod Organizer 1.0.7
 
-The organizer now offers these merge tools to everyone on 1.0.5.
+- **Merge workspace** automatically applies a matching settings menu patch during analysis.
+- **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
+- To repair a previous merge, add the PAK to **Merge workspace** and analyze it. Review the result, save it under a new name and disable the old copy before playing.
+
+## 1.0.6
 
 - Merge audio settings and other INI changes alongside game data and assets. Choose **Auto patch** when a matching patch is available for a shared menu.
 - Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.

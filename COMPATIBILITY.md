@@ -1,8 +1,8 @@
 # Compatibility patches
 
-## Icarus Voice and GamePad Support
+## Controller settings menus
 
-Add the full Voice PAK alongside GamePad Support or a previous merge containing its menu. Choose **Auto patch** if the settings menu and dependencies match a supported Classic or Controller build. The patch works in either order. Review other conflicts separately. A different player state or UI may need a patch from the mod authors.
+Analyze the original mods together or add a previous merge on its own. The organizer checks the menu, controller interface and related files before applying a built-in repair. Check the applied patches and any other conflicts. Save the result under a new name, then disable the copies it replaces.
 
 ## Apply a patch
 
