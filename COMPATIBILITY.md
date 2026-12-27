@@ -1,5 +1,9 @@
 # Compatibility patches
 
+## Icarus Voice and GamePad Support
+
+Add the full Voice PAK alongside GamePad Support or a previous merge containing its menu. Choose **Auto patch** if the settings menu and dependencies match a supported Classic or Controller build. The patch works in either order. Review other conflicts separately. A different player state or UI may need a patch from the mod authors.
+
 ## Apply a patch
 
 Add your mods and any separate patch package to **Merge workspace**, then choose **Analyze**. If the files match a patch, click **Auto patch**. Dova Locks 1.1.6 and Pickup and Move 1.0 are recognized in either order. The original files stay in place.
