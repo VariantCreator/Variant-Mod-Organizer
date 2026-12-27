@@ -1,18 +1,20 @@
-# Variant Mod Organizer 1.0.5
+# Variant Mod Organizer 1.0.6
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.5) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.6) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## What’s new in 1.0.5
+## What’s new in 1.0.6
 
-Already on 1.0.5? Close the organizer and run the new installer over your installation. For portable use, extract the entire ZIP into a fresh folder. The version stayed the same, so you won’t get another update prompt.
+On 1.0.5? Open **Organizer updates** and choose **Download and open setup**. If you use the portable edition, extract the new ZIP into a fresh folder.
 
 - Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
 - Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
 - Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+
+### Game data
 
 - **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
 - If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
@@ -24,8 +26,8 @@ After an ICARUS update, reopen the project or analyze your mods again. Use the o
 
 You can install the current version without opening the organizer.
 
-- **Installed version** — [Download the 1.0.5 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.5/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
-- **Portable version** — [Download the 1.0.5 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.5/Variant-Mod-Organizer-1.0.5-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
+- **Installed version** — [Download the 1.0.6 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.6/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
+- **Portable version** — [Download the 1.0.6 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.6/Variant-Mod-Organizer-1.0.6-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
 
 Keep your mods, downloads, settings and profiles. You don’t need to uninstall or delete anything.
 
@@ -50,7 +52,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.5-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.6-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 

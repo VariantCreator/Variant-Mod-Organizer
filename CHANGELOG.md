@@ -1,8 +1,12 @@
-# Variant Mod Organizer 1.0.5
+# Variant Mod Organizer 1.0.6
+
+The organizer now offers these merge tools to everyone on 1.0.5.
 
 - Add Icarus Voice directly to a merge, including its audio settings. **Auto patch** can combine the settings menu with matching GamePad Support builds.
 - Add an existing merged PAK alongside new mods. Review conflicting settings, controls and shared assets before you build.
 - Choose **Open pack or UE4SS ZIP** to prepare separate copies of Lua mods and add companion PAKs to your list.
+
+## 1.0.5
 
 - **Create data mod** shows the ICARUS version, data revision and number of tables loaded from your game.
 - If ICARUS updates while you’re editing, saving keeps the original build information. Reopen the project to review your edits against the new tables.
