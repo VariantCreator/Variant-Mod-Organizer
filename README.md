@@ -1,12 +1,19 @@
-# Variant Mod Organizer 1.0.7
+# Variant Mod Organizer 1.0.8
 
 By Dova
 
 I built Variant Mod Organizer for my Variant servers and decided to share it with other ICARUS players. Use it to merge mods, save a setup for each server or switch back to your solo game.
 
-[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.7) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
+[Download for Windows](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/tag/v1.0.8) · [Report a problem](https://github.com/VariantCreator/Variant-Mod-Organizer/issues)
 
-## What’s new in 1.0.7
+## What’s new in 1.0.8
+
+- Pick a Nexus file, finish the download steps in your browser and allow it to open Variant. The file appears in the library you already have open.
+- **Nexus download link** checks which program Windows actually opens. If you use another manager, you can keep it and add files manually.
+- New links wait their turn while a download is running.
+- For future updates, choose **Update now** in the notification. Portable users can download the ZIP there instead.
+
+### Merge workspace
 
 - **Merge workspace** automatically applies a matching settings menu patch during analysis.
 - **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
@@ -24,8 +31,8 @@ After an ICARUS update, reopen the project or analyze your mods again. Use the o
 
 You can install the current version without opening the organizer.
 
-- **Installed version** — [Download the 1.0.7 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.7/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
-- **Portable version** — [Download the 1.0.7 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.7/Variant-Mod-Organizer-1.0.7-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
+- **Installed version** — [Download the 1.0.8 installer](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.8/Variant-Mod-Organizer-Installer.exe). Close the organizer if it’s running, then run setup in your existing installation folder.
+- **Portable version** — [Download the 1.0.8 ZIP](https://github.com/VariantCreator/Variant-Mod-Organizer/releases/download/v1.0.8/Variant-Mod-Organizer-1.0.8-portable.zip). Extract the whole ZIP to a fresh folder and run `Variant-Mod-Organizer.exe` there.
 
 Keep your mods, downloads, settings and profiles. You don’t need to uninstall or delete anything.
 
@@ -50,7 +57,7 @@ Use 64-bit Windows 10 (1809 or later) or Windows 11. The .NET runtime is include
 
 - **Updating?** Open **Organizer updates** to check for a newer version. When one is available, choose **Download and open setup**.
 - **First install**  Run `Variant-Mod-Organizer-Installer.exe` and open **Variant Mod Organizer** from Start.
-- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.7-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
+- **Portable**  Extract the entire `Variant-Mod-Organizer-1.0.8-portable.zip` to a new folder and open `Variant-Mod-Organizer.exe`. Keep the extracted files together.
 
 Close the organizer before installing. Your mods, profiles and settings stay in place.
 
@@ -183,7 +190,15 @@ Check the preview before choosing **Apply profile**. If a saved PAK differs from
 
 ## 🔎 Find and manage mods
 
-Search Nexus Mods or Jimk72 / IMM by name or author in **Browse mods**. Nexus also accepts mod IDs, links and `@author`. Connect a Nexus API key for file lists and downloads. Premium supports direct downloads. Free accounts can paste a **Mod Manager Download** link into **Nexus download link**.
+Search Nexus Mods or Jimk72 / IMM by name or author in **Browse mods**. Nexus also accepts mod IDs, links and `@author`. Connect a Nexus API key for file lists and downloads. Premium accounts can download directly.
+
+For a free Nexus account, sign in to the same account in the browser and in Variant.
+
+1. Under **Browse mods → Nexus Mods**, open **Nexus download link** and choose **Use this manager for Nexus links**. Windows uses one manager for all games. If you use another manager, you can keep it and use manual downloads instead.
+2. If prompted, choose **Open default apps**, find **NXM** and select **Variant Mod Organizer**. Come back and choose **Check again**.
+3. Select your file in Variant and continue on Nexus. Finish the download steps on the site and allow the browser to open Variant. Keep the library open to use your current connection.
+
+If the site only offers **Manual Download**, save the file and use **Downloads → Add local files**. You can also paste a temporary ICARUS link into **Nexus download link**. Keep it private.
 
 Use **Install PAK or ZIP** in Downloads or drag installed mods between Enabled and Disabled in **Manage installed**. **Delete permanently** in Downloads and **Delete selected** in Manage installed both erase files after confirmation. Neither can be undone.
 

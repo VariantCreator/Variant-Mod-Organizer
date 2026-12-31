@@ -1,4 +1,11 @@
-# Variant Mod Organizer 1.0.7
+# Variant Mod Organizer 1.0.8
+
+- Pick a Nexus file, finish the download steps in your browser and allow it to open Variant. The file appears in the library you already have open.
+- **Nexus download link** checks which program Windows actually opens. If you use another manager, you can keep it and add files manually.
+- New links wait their turn while a download is running.
+- For future updates, choose **Update now** in the notification. Portable users can download the ZIP there instead.
+
+## 1.0.7
 
 - **Merge workspace** automatically applies a matching settings menu patch during analysis.
 - **Verify** flags known controller menu conflicts. The organizer blocks a build if it detects a known mismatch it can’t repair.
